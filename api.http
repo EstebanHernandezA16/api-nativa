@@ -1,0 +1,13 @@
+### Recuperar informacion del pokemon kadabra
+GET http://localhost:3001/pokemon/kadabra
+### para crear un pokemon
+POST http://localhost:3001/pokemon
+Content-Type: application/json
+
+{
+    "name": "kadabra",
+    "type": "psychic",
+    "moves": [
+        "Psi ray"
+    ]
+}
